@@ -1,0 +1,78 @@
+{
+  "synthetic_pipeline": {
+    "Houston2013": {
+      "hsi_clean_shape": [
+        349,
+        1905,
+        144
+      ],
+      "lidar_shape": [
+        349,
+        1905,
+        1
+      ],
+      "synthetic_train_n": 300,
+      "synthetic_val_n": 300,
+      "synthetic_test_n": 2400
+    },
+    "MUUFL": {
+      "hsi_clean_shape": [
+        325,
+        220,
+        64
+      ],
+      "lidar_shape": [
+        325,
+        220,
+        2
+      ],
+      "synthetic_train_n": 220,
+      "synthetic_val_n": 220,
+      "synthetic_test_n": 1760
+    },
+    "Trento": {
+      "hsi_clean_shape": [
+        166,
+        600,
+        63
+      ],
+      "lidar_shape": [
+        166,
+        600,
+        1
+      ],
+      "synthetic_train_n": 120,
+      "synthetic_val_n": 120,
+      "synthetic_test_n": 960
+    }
+  },
+  "analytical_complexity": {
+    "Houston2013": {
+      "hsi_encoder_params": 37235,
+      "lidar_encoder_params": 52392,
+      "cross_film_params": 6444,
+      "fusion_params": 93168,
+      "classifier_head_params": 27023,
+      "total_bissg_net_params": 216262,
+      "model_size_fp32_mb": 0.825
+    },
+    "MUUFL": {
+      "hsi_encoder_params": 37235,
+      "lidar_encoder_params": 52608,
+      "cross_film_params": 6444,
+      "fusion_params": 93168,
+      "classifier_head_params": 26507,
+      "total_bissg_net_params": 215962,
+      "model_size_fp32_mb": 0.824
+    },
+    "Trento": {
+      "hsi_encoder_params": 37235,
+      "lidar_encoder_params": 52392,
+      "cross_film_params": 6444,
+      "fusion_params": 93168,
+      "classifier_head_params": 25862,
+      "total_bissg_net_params": 215101,
+      "model_size_fp32_mb": 0.821
+    }
+  }
+}

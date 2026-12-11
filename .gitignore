@@ -1,0 +1,11 @@
+﻿venv/
+.venv/
+venv_clean/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+*.mat
+*.tif
+*.tiff
+*.log
